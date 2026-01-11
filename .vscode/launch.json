@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Admin/Downloads/Projet_Architecture_Des_ordinateurs_Romaissae_GHALEM_Balsem_DAKHLI/Projet_Architecture_Des_ordinateurs/emulator",
-      "program": "c:/Users/Admin/Downloads/Projet_Architecture_Des_ordinateurs_Romaissae_GHALEM_Balsem_DAKHLI/Projet_Architecture_Des_ordinateurs/emulator/build/Debug/outDebug",
+      "cwd": "c:/Users/Admin/Downloads/Projet_Architecture_Des_ordinateurs_Romaissae_GHALEM_Balsem_DAKHLI/emulator",
+      "program": "c:/Users/Admin/Downloads/Projet_Architecture_Des_ordinateurs_Romaissae_GHALEM_Balsem_DAKHLI/emulator/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
